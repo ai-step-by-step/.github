@@ -1,7 +1,7 @@
 <h1 align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <img src="assets/cover-light.svg" alt="AI Systems Atlas. A friendly map of AI, one simple idea at a time." width="100%">
+  <img src="assets/cover-light.svg" alt="AI Step by Step. A friendly map of AI, one simple idea at a time." width="100%">
 </picture>
 </h1>
 
