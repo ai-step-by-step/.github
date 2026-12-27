@@ -47,7 +47,7 @@ You just learned from examples, a bit like a machine does. **[See the answer and
 </a>
 
 <p align="center">
-<a href="https://ai-step-by-step.github.io/ai-for-engineers/level-2/loop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eng-see-dark.svg"><img src="assets/eng-see-light.svg" alt="See: how an agent works inside" width="27%"></picture></a>
+<a href="https://ai-step-by-step.github.io/ai-for-engineers/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eng-see-dark.svg"><img src="assets/eng-see-light.svg" alt="See: open the course" width="27%"></picture></a>
 <a href="https://ai-step-by-step.github.io/ai-for-engineers/level-2/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eng-build-dark.svg"><img src="assets/eng-build-light.svg" alt="Build: create your own agent" width="27%"></picture></a>
 <a href="https://ai-step-by-step.github.io/ai-for-engineers/level-2/check/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/eng-check-dark.svg"><img src="assets/eng-check-light.svg" alt="Check: test what an agent did" width="27%"></picture></a>
 </p>
